@@ -12,6 +12,9 @@ Zie hier prototype #1.
 ![image](https://github.com/user-attachments/assets/a2537d1b-e1db-4a97-a5b8-8bcceb26aa79)
 Deze versie kan een blokgolf outputten van 5 tot 20Khz en heeft ook enige vorm van dutycycle control, de dutycycle kon betrouwbaar van zo'n 10 tot 90% worden aangepast.
 
+# Flyback transformatoren
 Nu is er wel een manier om een flybacktransformator aan te sturen, maar er mist een cruciaal ding. De flybacktransformator. Normaliter zijn flybacktransformatoren heel simpel te vinden in oude CRT TV's. Dus Thijn en Sybren zijn langs vrijwel iedere kringloopwinkel in Zwolle geweest. Er zijn wel meerdere TV's gespot in de kringloopwinkels, maar deze waren allemaal voor show. Geen enkele was in Zwolle te koop. Er werdt dus de keuze gemaakt om een TV van marktplaats te halen, en deze te slopen voor zijn flyback transformator. De goedkoopste TV van marktplaats was er eentje uit Smilde, dus Thijn heeft in de meivakantie een kleine roadtrip gemaakt naar Drenthe om de TV in smilde op te halen.
 
 De eerste transformator die we in onze handen gekregen hebben was een relatief moderne TV transformator met interne cascadeschakelingen, deze zou (indien goed aangestuurd) zo'n 27,5Kv op zijn uitgang kunnen hebben. Alhoewel was er geen duidelijke documentatie te vinden over de transformator en aangezien we ook geen duidelijke primaire konden vinden hebben we onze eigen primaire gewonden om de ferrietkern. Deze bestond uit zo'n 7 windingen en werdt aangestuurd met de 12V blokgolf uit de 555 timer.
+
+![image](https://github.com/user-attachments/assets/1e4e13d7-dec4-4f88-8d7f-a05f85988d97)
