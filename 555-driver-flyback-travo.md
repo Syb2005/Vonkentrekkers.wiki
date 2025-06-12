@@ -33,3 +33,9 @@ Zie hieronder een foto van prototype bord 2.
 ![image](https://github.com/user-attachments/assets/de654041-d8d4-4b9a-bef5-5ea16902e3f2)
 
 Deze werkte uiteindelijk zeer goed, de uiteindelijke PCB is daarom ook op dit bord gebaseerd.
+
+# altium schematics
+
+# PCB design
+
+# uiteindelijk product
