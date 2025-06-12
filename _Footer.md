@@ -1,1 +1,5 @@
-hoi
+Om de flyback transformator aan te sturen hebben we een blokgolf nodig die ook een relatief vermogen aankan. Hier zijn veel mogelijkheden en veel verschillende schakelingen mogelijk voor. Uiteindelijk is hier voor de meest simpele gekozen, de 555 timer die een blokgolf genereerd met een mosfet op de output. Zo is het mogelijk om een relatief stabiele en precieze blokgolf te maken, terwijl deze ook nog meerdere ampères door kan sturen naar zijn belasting.
+
+Thijn was verantwoordelijk voor dit circuit en heeft dit als volgt aangepakt. Als eerst is er een schakeling gesimuleerd in LTspice, om een algemeen inzicht te geven en ook om verschillende veiligheidsschakelingen te testen.
+![image](https://github.com/user-attachments/assets/eccd4db0-f971-4e75-8c68-68e0d59f4aaa)
+Voor deze simulatie zijn realistische componenten gekozen, zoals de IRF540 en de NE555 timer.
