@@ -35,7 +35,20 @@ Zie hieronder een foto van prototype bord 2.
 Deze werkte uiteindelijk zeer goed, de uiteindelijke PCB is daarom ook op dit bord gebaseerd.
 
 # altium schematics
+De altium schematica zijn relatief simpel. Deze bestaat uit een paar weerstanden, condensatoren, een 555 timer, een paar terminals en een paar ledjes. Zie hieronder een foto van de schematic.
+
+![image](https://github.com/user-attachments/assets/a66a0ed1-ea7b-4098-9cf4-41f7442a768f)
+
+Daarnaast zijn in de schematic ook een paar veiligheidsfuncties en eigenschappen gedesigned die niet aanwezig waren in de prototypes. Zoals de twee terminals waar schakelaars in verbonden kunnen worden om te voorkomen dat er direct hoogspanning gemaakt wordt zodra de voeding aangesloten is. Ook zijn er drie ledjes aanwezig om weer te geven welk deel van de schakeling aanstaat en actief is. 1 voor de voeding, 1 laat zien dat alles op "scherp" staat en 1 gaat aan zodra er hoogspanning gemaakt wordt. Ook is er een zekering aanwezig, als deze doorbrandt dan stopt ook direct de hele schakeling.
 
 # PCB design
+Van de schematic is er een PCB ontworpen. Deze is zo'n 5 bij 7,5cm en is orderlijk en logisch ontworpen. Ook heb zijn er testpunten geïmplementeerd, zo valt er makkelijker problemen te diagnostiseren. De 555 timer gaat in een IC voet gemonteerd worden, hier is voor gekozen omdat de verwachting is dat deze een keer gaat sneuvelen door de hoogspanning die gemaakt wordt. Zo kan die makkelijk vervangen worden. Dit valt allemaal te zien in de foto hieronder.
 
-# uiteindelijk product
+![image](https://github.com/user-attachments/assets/653734b3-1990-4054-9734-5c13fadeda3d)
+
+
+# PCB product
+
+Zie hier het volledig gesoldeerde PCB product.
+
+![image](https://github.com/user-attachments/assets/bf675a0b-18b2-4292-8c16-2be3a98daa36)
