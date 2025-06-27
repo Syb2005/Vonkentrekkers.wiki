@@ -1,4 +1,49 @@
 # **DRIVER FLYBACK-TRAFO**
+## introductie
+Om de flyback transformator aan te sturen hebben we een blokgolf nodig die ook een relatief vermogen aankan. Hier zijn veel mogelijkheden en veel verschillende schakelingen mogelijk voor. Uiteindelijk is hier voor de meest simpele gekozen, de 555 timer die een blokgolf genereerd met een mosfet op de output. Zo is het mogelijk om een relatief stabiele en precieze blokgolf te maken, terwijl deze ook nog meerdere ampères door kan sturen naar zijn belasting.
+
+## simulatie
+Thijn was verantwoordelijk voor dit circuit en heeft dit als volgt aangepakt. Als eerst is er een schakeling gesimuleerd in LTspice, om een algemeen inzicht te geven en ook om verschillende veiligheidsschakelingen te testen.
+![image](https://github.com/user-attachments/assets/eccd4db0-f971-4e75-8c68-68e0d59f4aaa)
+Voor deze simulatie zijn realistische componenten gekozen, zoals de IRF540 en de NE555 timer. Er is een potmeter aanwezig in de schakeling om de frequentie van de blokgolf te kunnen veranderen, dit is nodig omdat er nog niet zeker was welke flyback transformator werdt gebruikt. En zo blijft er een beetje flexibiliteit aanwezig in de schakeling.
+
+## prototype 1
+Na deze simulatie is er voor gekozen om de schakeling ook in het echt op te bouwen. Het 555 timer circuit is op een gaatjes print gezet, waarbij de mosfet via een stel female pin headers werdt verbonden. Zo kon er geëxperimenteerd worden met verschillende mosfets. De schakeling op dit gaatjesprint had nog geen beschermingscircuits zoals bijvoorbeeld snubbers of vrijloopdiodes. In de simulatie was wel duidelijk geworden dat als er geen type laagdoorlaatfilter over de Vds van de mosfet staat dat daar veel ringingen ontstaan.
+Zie hier prototype #1.
+![image](https://github.com/user-attachments/assets/a2537d1b-e1db-4a97-a5b8-8bcceb26aa79)
+Deze versie kan een blokgolf outputten van 5 tot 20Khz en heeft ook enige vorm van dutycycle control, de dutycycle kon betrouwbaar van zo'n 10 tot 90% worden aangepast.
+
+
+
+## protoype 2
+De opstelling die nu aanwezig was met het driver bord met PWM en Freq control en mosfet werkten opzich prima met de TV transformator. Maar er werd al snel duidelijk dat het een heel gezeur was om de trafo te verbinden met het driverbord. Dit werdt in eerste instantie gewoon gedaan met Dupont kabels en zoals verwacht, deze werden warm bij hogere stromen.
+
+Dus Thijn nam het opzich om een nieuw prototype bord te maken op gaatjesprint, dit nieuw bordje had de mosfet en de 555 timer op hetzelfde printje. Daarnaast was de mosfet bescherm doormiddel van een snubber en in eerste instantie waren er ook vrijloopdiodes aanwezig. Het bordje had echter geen PWM control meer, voor de toepassing van dit project had dat niet zoveel effect. Een duidelijke verbetering was wel het gebruik van terminalblocks. Zo konden er gemakkelijk MOSFET's en verschillende belastingen vervangen of verwisseld worden. Zo is er ook getest of bepaalde type MOSFET's beter presteerde dan de ander. Er zijn twee verschillende getest, namelijk de STW80NE06 en de IRF540N. De STW80NE06 is een echte vermogens MOSFET en kan zo'n 80 ampère aan, alleen heeft deze een relatief lage maximale Vds. Daarom kwamen we eruit dat de IRF540N beter was, omdat deze beter tegen de spikes kon die de primaire spoel genereerd. Waarom werden er dan vrijloopdiodes gebruikt? In eerste instantie waren die aanwezig om de MOSFET's te beschermen, maar het blijkt dat de output van transformator dan zeer gelimiteerd wordt. En apart daarvan sluiten ze de primaire spoel eigenlijk kort dus ze worden ook nog eens warm. Daarom is er besloten om ze weg te halen en te kiezen voor een MOSFET die bestemd is tegen de spanningspieken van de spoel, de IRF540N was hiervoor zeer geschikt.
+
+Zie hieronder een foto van prototype bord 2.
+![image](https://github.com/user-attachments/assets/de654041-d8d4-4b9a-bef5-5ea16902e3f2)
+
+Deze werkte uiteindelijk zeer goed, de uiteindelijke PCB is daarom ook op dit bord gebaseerd.
+
+## altium schematics
+De altium schematica zijn relatief simpel. Deze bestaat uit een paar weerstanden, condensatoren, een 555 timer, een paar terminals en een paar ledjes. Zie hieronder een foto van de schematic.
+
+![image](https://github.com/user-attachments/assets/a66a0ed1-ea7b-4098-9cf4-41f7442a768f)
+
+Daarnaast zijn in de schematic ook een paar veiligheidsfuncties en eigenschappen gedesigned die niet aanwezig waren in de prototypes. Zoals de twee terminals waar schakelaars in verbonden kunnen worden om te voorkomen dat er direct hoogspanning gemaakt wordt zodra de voeding aangesloten is. Ook zijn er drie ledjes aanwezig om weer te geven welk deel van de schakeling aanstaat en actief is. 1 voor de voeding, 1 laat zien dat alles op "scherp" staat en 1 gaat aan zodra er hoogspanning gemaakt wordt. Ook is er een zekering aanwezig, als deze doorbrandt dan stopt ook direct de hele schakeling.
+
+## PCB design
+Van de schematic is er een PCB ontworpen. Deze is zo'n 5 bij 7,5cm en is orderlijk en logisch ontworpen. Ook zijn er testpunten geïmplementeerd, zo valt er makkelijker problemen te diagnostiseren. De testpunten geven de volgende dingen aan: TP-1 = VDD, TP-2 = Vds, TP-3 = blok output en TP-4 = Vgs. De 555 timer gaat in een IC voet gemonteerd worden, hier is voor gekozen omdat de verwachting is dat deze een keer gaat sneuvelen door de hoogspanning die gemaakt wordt. Zo kan die makkelijk vervangen worden. Ook zijn de routes waar de hogere stromen doorheen lopen die de belasting voeden en door de MOSFET gaan 1mm dik gemaakt. Hier is voor gekozen om er zeker van te zijn dat ze niet veel opwarmen door de mogelijke hoge stromen door de flyback trafo. Zie de foto hieronder.
+
+![image](https://github.com/user-attachments/assets/653734b3-1990-4054-9734-5c13fadeda3d)
+
+
+## PCB product
+
+Zie hier het volledig gesoldeerde PCB product.
+
+![image](https://github.com/user-attachments/assets/bf675a0b-18b2-4292-8c16-2be3a98daa36)
+
 # **FLYBACK-TRAFO**
 
 Nu is er wel een manier om een flybacktransformator aan te sturen, maar er mist een cruciaal ding. De flybacktransformator. Normaliter zijn flybacktransformatoren heel simpel te vinden in oude CRT TV's. Dus Thijn en Sybren zijn langs vrijwel iedere kringloopwinkel in Zwolle geweest. Er zijn wel meerdere TV's gespot in de kringloopwinkels, maar deze waren allemaal voor show. Geen enkele was in Zwolle te koop. Er werdt dus de keuze gemaakt om een TV van marktplaats te halen, en deze te slopen voor zijn flyback transformator. De goedkoopste TV van marktplaats was er eentje uit Smilde, dus Thijn heeft in de meivakantie een kleine roadtrip gemaakt naar Drenthe om de TV in smilde op te halen.
