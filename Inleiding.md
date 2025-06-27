@@ -12,21 +12,33 @@ Het nut van deze eisen is om onder andere de veiligheid van de gebruiker en of t
 
 ## Binnen de scope van dit project valt:
 •	Ontwikkeling van de hardware: Het ontwerpen en bouwen van het fysieke systeem.
+
 •	Ontwikkeling van het ontwerp: Het ontwerpen van de schakelingen en systemen voor het opwekken, meten en of weergeven van EMI.
+
 •	Testen van het ontwerp en hardware: Het uitvoeren van tests op de gemaakte hardware om te controleren of het voldoet aan de eisen.
+
 •	Doorrekeningen van het ontwerp: Het doorrekenen van componenten en specificaties om de technische haalbaarheid te verifiëren.
+
 •	Simulaties van het ontwerp: Het simuleren van het ontwerp.
+
 •	Maken van de behuizing: Het ontwerpen van de behuizing van het prototype.
+
 
 ## Buiten de scope van dit project valt:
 •	Gebruik van het eindproduct voor lessen en of open dagen: Het eindproduct wordt niet gebruikt voor demonstraties door de studenten buiten het project.
+
 •	Onderhoud van de schakelingen na afloop van het project: Het onderhoud van het systeem na de voltooiing van het project is niet inbegrepen. Alhoewel contact opnemen altijd mag.
+
 
 ## De randvoorwaardes van dit project zijn:
 •	Budget: Het budget moet voldoende zijn om de benodigde middelen voor het project te dekken. Het exacte budget wordt nader bepaald.
+
 •	Gebruik van apparatuur: Toegang tot apparatuur van Windesheim is essentieel voor het testen en valideren van het product.
+
 •	Veiligheid: De veiligheid van de gebruikers moet te allen tijde gegarandeerd worden tijdens de ontwerpfase en de testfase.
+
 •	Tijdsplanning: Het project moet voor 20 juni compleet operationeel zijn.
+
 
 
 
