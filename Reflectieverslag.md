@@ -54,3 +54,42 @@ Ik waardeerde de vrijheid die we kregen binnen dit project en hoop dit vaker te 
 Tijdens dit project kwam mijn kernkwaliteit – **verbeelding** – goed van pas. Daardoor kon ik vaak al een paar stappen vooruit denken. Tegelijkertijd merkte ik ook dat dit soms tegen me werkte: zo bedachten we in de laatste week nog om een Faraday cage te bouwen, terwijl dit eigenlijk buiten de opdracht viel. Toch vond ik het waardevol om dit te doen, omdat het hielp om het effect van EMI-bescherming duidelijk te demonstreren.
 
 ---
+
+
+
+
+# Reflectieverslag - Thijn Berkhoff
+
+Als ik persoonlijk terugkijk naar de afgelopen periode dat ik bezig was met dit project dan merk ik dat ik voor mijn gevoel hier zeer actief mee bezig was. Ik denk dat de voornamelijkste reden komt omdat ik het persoonlijk ook gewoon een leuk project vindt, ik zie mezelf eigenlijk wel als een echte vonkentrekker. Daarnaast vind ik het ook wel een hele prestatie dat Sybren en ik het project elektronica in één periode volledig hebben kunnen afronden, ondanks dat wij geen bedrijf hebben kunnen vinden.
+
+## Leerdoelen
+
+### Inzicht
+
+Mijn eerste leerdoel is inzicht, ik wil namelijk beter inzicht krijgen in EMI en hoe ik mijn designs hierop kan beschermen. Ik heb voor mijn gevoel wel een goede dosis aan inzicht gekregen, wat een grote hoeveelheid EMI in staat is om te doen. Namelijk het laten crashen van labvoeding schermen, het verbreken van Bluetooth connecties en het flippen van willekeurige bitjes in microcontrollers. Nu weet ik dat als ik in de toekomst een bepaald iets moet gebruiken met draadloze communicatie dat ik daarop inspeel en de verschillende situaties test.
+
+### Kennis
+
+In het plan van aanpak was mijn tweede leerdoel Kennis, ik wou namelijk beter worden in het designen analoge schakelingen en wat effecten van buitenaf kunnen betekenen voor de desbetreffende schakelingen. Ik merk dat ik voor dit project in een keer veel meer weet over EMI, schakelende componenten en ook spoelen. Zo wist ik een paar maanden geleden nog niet zo heel goed wat een flyback transformator was en dat deze met een blokgolf wordt aangestuurd in plaats van een zuivere sinus. Nu weet ik dat wel, en nu weet ik ook dat ik bijvoorbeeld een schakelende mosfet moet beschermen.
+
+### EMI
+
+Ik wou ook meer te weten komen over EMI. Ook dat is gelukt, ik weet nu namelijk hoe ik een grote hoeveelheid EMI makkelijk kan maken. En daarnaast weet ik nu ook hoe moeilijk het soms kan zijn om ongewenste EMI in bedwang te houden. De actuele effecten van veel EMI kunnen snel heel groot worden lijkt mij.
+
+## Belangrijke gebeurtenissen
+
+### Flyback transformator 1
+De eerste gebeurtenis die voor mij belangrijk is is wel de allereerste test met de flyback transformator. Niet alleen omdat ik helemaal naar Smilde ben gereden om dat ding op te halen, maar ook omdat de pinout van dat ding onmogelijk was te decoderen. Dus Sybren en ik hebben gewoon onze eigen primaire gewikkeld om de transformator en dat lukte goed want we kregen er mooie vonken uit.
+
+### Cocktroft Walton trap
+
+Mijn tweede belangrijke gebeurtenis is de eerste keer dat Sybren en ik zijn cocktroft walton trap gingen uittesten. Bij de eerste poging deedt hij het niet omdat twee diodes verkeerd om stonden, bij de tweede poging deedt hij het zo goed dat ik en Sybren ervan schrokte en dat zelfs Henk het opmerkte van het geluid ondanks dat hij aan de andere kant van de elektrotechniek vleugel aanwezig was.
+
+### Het eindevent
+
+Mijn allerlaatste belangrijkste gebeurtenis is wel het eindevent met de posterpresentaties. Niet alleen omdat Sybren en ik hier konden pronken wat we hadden gemaakt, maar ook omdat we af en toe hier ook onze medestudenten stoorden. Zo activeerde wij een schakeling die tegenover onze tafel stond. Daarnaast is de PCB die ik heb ontworpen de eerste PCB van mij die het in een keer vlekkeloos deed.
+
+## Terugblik op de periode
+
+Als ik terugkijk naar afgelopen periode dan ben ik zeer tevreden. Ik vondt het leuk dat ik een opdracht had die begon als een concept en uitgroeide naar een schakeling die in staat is om 20Kv te maken.
+
