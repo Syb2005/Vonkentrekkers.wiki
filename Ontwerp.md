@@ -1,14 +1,31 @@
 # Algemeen-schema
 ![image](https://github.com/user-attachments/assets/b23bbd55-f7a2-4225-980e-aff92b6333f0)
+
 Om hoogspanning te Creeeren zijn er veel mogelijkheden. In dit Hoofdstuk vind je de ontwerpkeuzes en de onderbouwing hiervan. bovenstaand diagram geeft het globale ontwerp weer. Wij hebben gekozen om een Flyback-Trafo te gebruiken. Hiervoor is een driver nodig en verder maken wij gebruik van een spanningsvermedigvuldiger om de spanning die laatste stap omhoog te geven
+
+# FlyBack-Trafo
+De keuze voor een Flyback-Trafo stond snel fast. Er is veel informatie over de werking te vinden. Het is haalbaar om flybacktrafo's te vinden. En met zijn hoge wikkelverhouding zeer geschikt om hoogspaning mee te maken. De rest van het ontwerp is hier dus omheen ontworpen.
 
 
 # Driver-Trafo
-## Concepten-Driver
-## 555-timer
+Concepten-Driver
+Een driver is nodig een Flyback-Trafo aan te kunnen sturen.
+Er is gekeken naar:
 
-# FlyBack-Trafo
+Zero-Voltage Switching (ZVS) driver. 
+Switching Mosfet(555 timer) driver.
+
+
+## ZVS-driver
+## 555 timer
+## Keuze
+
 
 # Spannings-vermedigvuldiger
-## Concepten-vermedigvuldiger
-## cockcroft-Walton
+
+Concepten-vermedigvuldiger
+Als laate stap is er nog een spannings vermedigvuldeging nodig om nog grotere spaningen te maken.
+mogelijke opties waren:
+
+## Cockcroft-Walton
+## Marx generator
