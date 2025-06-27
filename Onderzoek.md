@@ -12,7 +12,3 @@ EMI ontstaat door het veranderen van een elektromagnetisch veld. Dit gebeurt bij
 ## Hoe maken wij EMI?
 De stoorzender werkt als volgt: door een hoog spanningsverschil en een snel schakelmoment (een zeer steile flank) ontstaat er een sterk wisselend elektromagnetisch veld. Hoe steiler de flank, hoe groter de elektromagnetische storing. Omdat de stroomsterkte weinig invloed heeft op de bandbreedte, maar meer op de afstand waarop we kunnen storen, is de stroomsterkte geen prioriteit geweest.
 
-# **Hoe maken wij hoogspanning**
-## algemeen schema
-## Driver 
-## Spanningsverdubbelaar
