@@ -91,5 +91,9 @@ Mijn allerlaatste belangrijkste gebeurtenis is wel het eindevent met de posterpr
 
 ## Terugblik op de periode
 
-Als ik terugkijk naar afgelopen periode dan ben ik zeer tevreden. Ik vondt het leuk dat ik een opdracht had die begon als een concept en uitgroeide naar een schakeling die in staat is om 20Kv te maken. Ik merkte dat ik zelf initiatief nam om bijvoorbeeld de eerste drivers al op gaatjesprint te zetten.
+Als ik terugkijk naar afgelopen periode dan ben ik zeer tevreden. Ik vondt het leuk dat ik een opdracht had die begon als een concept en uitgroeide naar een schakeling die in staat is om 20Kv te maken. Ik merkte dat ik zelf initiatief nam om bijvoorbeeld de eerste drivers al op gaatjesprint te zetten. Als ik dat vergelijk met bijvoorbeeld PIB of DriveXchange dan denk ik dat het kom omdat ik het persoonlijk een heel leuk project vondt. En dat daarom ook mijn beste eigenschappen naar voren kwamen. Daarnaast kwam het ook goed uit dat we ook vakken kregen die veel betrokking hadden tot dit project, zoals power electronics en netwerktheorie 3. 
+
+Ik kan niet zo snel aan negatieve dingen denken van dit project, misschien het geld dat ik heb moeten uitgeven maar dat heb ik zoiezo op mezelf ook al gedaan voor hobbyprojecten.
+
+Daarom ben ik zeer tevreden, en sluit ik dit project met een goed gevoel af.
 
