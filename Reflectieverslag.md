@@ -91,5 +91,5 @@ Mijn allerlaatste belangrijkste gebeurtenis is wel het eindevent met de posterpr
 
 ## Terugblik op de periode
 
-Als ik terugkijk naar afgelopen periode dan ben ik zeer tevreden. Ik vondt het leuk dat ik een opdracht had die begon als een concept en uitgroeide naar een schakeling die in staat is om 20Kv te maken.
+Als ik terugkijk naar afgelopen periode dan ben ik zeer tevreden. Ik vondt het leuk dat ik een opdracht had die begon als een concept en uitgroeide naar een schakeling die in staat is om 20Kv te maken. Ik merkte dat ik zelf initiatief nam om bijvoorbeeld de eerste drivers al op gaatjesprint te zetten.
 
