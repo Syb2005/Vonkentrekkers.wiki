@@ -51,7 +51,7 @@ Ik kijk positief terug op deze projectperiode. Ik ben trots op wat we hebben nee
 
 Ik waardeerde de vrijheid die we kregen binnen dit project en hoop dit vaker te mogen ervaren. Het gaf me ruimte om creatief te denken en eigen oplossingen te verzinnen. De leerstof sloot goed aan op onderwerpen uit Netwerktheorie 3, wat het geheel extra interessant maakte.
 
-Tijdens dit project kwam mijn kernkwaliteit – **verbeelding** – goed van pas. Daardoor kon ik vaak al een paar stappen vooruit denken. Tegelijkertijd merkte ik ook dat dit soms tegen me werkte: zo bedachten we in de laatste week nog om een Faraday cage te bouwen, terwijl dit eigenlijk buiten de opdracht viel. Toch vond ik het waardevol om dit te doen, omdat het hielp om het effect van EMI-bescherming duidelijk te demonstreren.
+Tijdens dit project kwam mijn kernkwaliteit – **verbeelding** – goed van pas. Daardoor kon ik vaak al een paar stappen vooruit denken. Tegelijkertijd merkte ik ook dat dit soms tegen me werkte: zo bedachten we in de laatste week nog om een Faraday cage te bouwen, terwijl dit eigenlijk buiten de opdracht viel. Toch vond ik het waardevol om dit te doen, omdat het hielp om het effect van EMI-bescherming duidelijk te demonstreren. Al was deze nog niet af.
 
 ---
 
