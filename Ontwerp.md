@@ -28,4 +28,5 @@ Als laate stap is er nog een spannings vermedigvuldeging nodig om nog grotere sp
 mogelijke opties waren:
 
 ## Cockcroft-Walton
+Een Cockcroft-Walton trap werkt door diodes en condensatoren te gebruiken om dc te 'stapelen'. eerst wordt pulserend dc gebruikt om de eerste condensator op te laden. De diode zorgt ervoor dat de stroom maar de helft van de tijd kan lopen zodat de condesator de spanning "omhoog" tilt. de tweede condensator en diode worden gebruikt om dit signaal gelijk te richten. Dit wis dan de nieuwe referentiespanning vorde volgende trap in de cascade. Dit Systeem werkt dus het beste op een hoge freqentie. Verder kun je de spaning negatief maken door de diodes om te polen. dit gebruiken wij in ons project om het poitenciaalverschil groot te maken en de oplaadtijd te halveren 
 ## Marx generator
