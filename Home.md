@@ -1,5 +1,9 @@
 # Welkom bij de GitHub wiki van het project vonkentrekken. Alle relevante informatie met betrekking tot dit project staat hier in de wiki.
 
+
+# Project Vonkentrekken
+## Door Thijn Berkhoff - 1198746 en Sybren Veninga - 1202924
+
 ## samenvatting
 
 De achtergrond van dit project begint bij Bart Snijder, docent elektrotechniek. Bart had een probleem, hij wou namelijk elektromagnetische interferentie (EMI) op een interessante manier demonstreren in zijn lessen netwerktheorie 3. Hiervoor wou hij een simpele opstelling die in staat was om bepaalde schakelingen zowel software als hardware matig te kunnen “storen”. Van daar dat de doelstelling van dit project is om een robuust en educatief apparaat te maken die de effecten van elektromagnetische interferentie aan kan tonen. Daarom luidt de hoofdvraag: “Hoe zou elektromagnetische interferentie op een interessante manier aangetoond kunnen worden doormiddel van een apparaat die uitstraalt en een ander schema dat de interferentie ontvangt?”
