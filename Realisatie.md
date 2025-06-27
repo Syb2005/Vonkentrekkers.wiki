@@ -1,4 +1,4 @@
-# **DRIVER FLYBACK-TRAFO**
+# **Flyback transformator driver**
 ## introductie
 Om de flyback transformator aan te sturen hebben we een blokgolf nodig die ook een relatief vermogen aankan. Hier zijn veel mogelijkheden en veel verschillende schakelingen mogelijk voor. Uiteindelijk is hier voor de meest simpele gekozen, de 555 timer die een blokgolf genereerd met een mosfet op de output. Zo is het mogelijk om een relatief stabiele en precieze blokgolf te maken, terwijl deze ook nog meerdere ampères door kan sturen naar zijn belasting.
 
@@ -52,7 +52,7 @@ De eerste transformator die we in onze handen gekregen hebben was een relatief m
 
 ![image](https://github.com/user-attachments/assets/1e4e13d7-dec4-4f88-8d7f-a05f85988d97)
 
-Omdat Thijn al het gevoel had dat deze flyback transformator ooit op de een of andere manier ging sneuvelen, heeft hij een setje trafo's gekocht op een sketchy website uit Oostenrijk. Dit setje bevatte 2 trafo's die lijken op bovenstaande foto, en 2 trafo's die wat ouder zijn en geen interne cascadeschakelingen heeft. Dat is wel fijn aangezien er dan pure AC uit de trafo komt, later met de experimenten werdt er ook gemerkt dat die trafo's beter presteerde. Zie hieronder de uiteindelijke trafo die gebruikt werd.
+Omdat Thijn al het gevoel had dat deze flyback transformator ooit op de een of andere manier ging sneuvelen, heeft hij een setje trafo's gekocht op een sketchy website uit Oostenrijk. De website heet HighVoltageShop.com en heeft een echte retro website uiterlijk. Dit setje bevatte 2 trafo's die lijken op bovenstaande foto, en 2 trafo's die wat ouder zijn en geen interne cascadeschakelingen heeft. Dat is wel fijn aangezien er dan pure AC uit de trafo komt, later met de experimenten werdt er ook gemerkt dat die trafo's beter presteerde. Zie hieronder de uiteindelijke trafo die gebruikt werd.
 
 ![image](https://github.com/user-attachments/assets/0f149bdc-dc08-41b9-aaff-3c903a29485a)
 Zie hier de ITT TFAT 311 / 37, deze is zo oud dat er helemaal geen documentatie over bestaat. Dus er is met de hand een hele ruwe pinout gerealiseerd.
